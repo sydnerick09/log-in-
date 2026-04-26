@@ -1,7 +1,7 @@
+"use client"; // ✅ MUST BE FIRST LINE
 
-import "./style.css";
-"use client";
 import { useState } from "react";
+import "./style.css";
 
 export default function Signup() {
   const [form, setForm] = useState({ email: "", password: "" });
@@ -47,6 +47,3 @@ export default function Signup() {
     </div>
   );
 }
-
-
-
